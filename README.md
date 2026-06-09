@@ -1,0 +1,2 @@
+# Artificial-Intelligence-Powered-Trade-Reconciliation-System-for-Capital-Markets
+According to financial market studies, trade reconciliation is the process of comparing transaction records between trading parties, brokers, custodians, and clearing houses to identify and resolve discrepancies. Traditional reconciliation systems rely heavily on rule-based matching techniques and manual intervention, making them inefficient .
